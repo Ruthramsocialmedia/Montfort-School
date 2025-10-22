@@ -1,0 +1,15 @@
+#: locale=en
+
+## Media
+
+### Title
+panorama_DA4BF1FC_C9F9_EEBF_41D9_871691B9AF44.label = Pano 1
+panorama_DA14862F_C9F9_F558_41E5_41B59F4EC9EA.label = Pano 2
+panorama_DA141A16_C9F9_FD4B_41C8_DC552C3A4F14.label = Pano 3
+
+## Tour
+
+### Description
+
+### Title
+tour.name = Montfort School ( ICSEANGLO INDIAN )
